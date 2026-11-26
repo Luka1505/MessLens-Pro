@@ -3,6 +3,7 @@
 A desktop app built with **Java 17+ (JavaFX)**, **JDBC (SQLite or MySQL)** and **Sarxos Webcam Capture**.
 Kitchen staff photograph each stage of a dish (**Ingredients -> Cooking -> Serving**) with a quality checklist,
 the mess head approves or rejects it, the warden confirms, and students see the verified timeline, rate meals and send complaints (with an optional photo).
+Video Explaination link : https://drive.google.com/file/d/1K19NCuVWyqHuZf0LaMKxQfWoNdHRxyWi/view?usp=sharing
 
 ---
 
